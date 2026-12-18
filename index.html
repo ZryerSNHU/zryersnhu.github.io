@@ -52,11 +52,6 @@
             <p>
                 Putting all these enhancements together, I was able to demonstrate my ability to understand an existing codebase, identify areas of improvement within the code, and apply several different computer science concepts to enhance the codebase. Through this ePortfolio, I can provide a clear picture of what I have learned, how I apply it to the projects I work on, and how I continue to hone my skills and continue to grow as a professional.
             </p>
-            <p>
-                <a href="documents/CS-499 Self-Assessment.docx" download>
-                    Download This Self-Assessment Here
-                </a>
-            </p>
         </section>
 
         <section id="code-review">
@@ -76,54 +71,47 @@
             </p>
             <article class="enhancement">
                 <h3>1. Software Design and Engineering</h3>
-                <p>
-                    Improvements to the application's interface,
-                    navigation, functionality, and security.
-                </p>
-            
                 <h4>Enhancement Narrative</h4>
                 <p>
-                    The artifact I selected for enhancement one, software design/engineering, is my weight tracking android application, that was originally made in my CS-360 class. It was created in May-June 2026 and was used to showcase what I had learned in the class of how to make different pages in an android application with basic features. The application allowed users to create an account, log in, add, view, update, and delete weight entries. It also prompted users if they wanted to enable SMS notifications on login. The weight entries and user information were stored in a local SQLite database. 
-
-	I selected this item to work on because it gave me a solid foundation since it was running and had functions and a small database that I could improve. I wanted to focus on making the application more streamlined, organized, and user-friendly, with an overall design overhaul. I went straight to work on improving the applications appearance, so I created a consistent color scheme of a dark navy complimented by orange accents. The home page was also becoming quite cluttered during development, so I created two separate pages for progress viewing and user settings. The user settings allowed users to manage their preferences and set weight goals. The progress page also made it easier for users to visualize their progress over time and having this on a separate page decluttered the application a ton. I also added proper logout functionality and improved upon the input validation to help stop invalid entries from being made that would normally cause the application to crash. Another improvement I made was adding password hashing instead of storing the user's passwords as strings. This helped address a major security weakness within my original application. 
-
-	The enhancements made in this milestone primarily follow those of outcomes four and five. Outcome four was met by implementing Java solutions in my Android application that followed proper software development practices with a focus on adding useful features for the users. I demonstrated competency in outcome 5 by identifying the security weaknesses of invalid inputs and weak password storage and handling. I then went on to implement proper password hashing and strong input validations in my input fields to prevent logical errors and crashes. All these improvements helped me to better understand software design and planning while also having a security mindset when developing these new features. 
+                    The artifact I selected for enhancement one, software design/engineering, is my weight tracking Android application, that was originally made in my CS-360 class. It was created in May-June 2026 and was used to showcase what I had learned in the class of how to make different pages in an Android application with basic features. The application allowed users to create an account, log in, add, view, update, and delete weight entries. It also prompted users if they wanted to enable SMS notifications on login. The weight entries and user information were stored in a local SQLite database.
+				</p> 
+				<p>
+					I selected this item to work on because it gave me a solid foundation since it was running and had functions and a small database that I could improve. I wanted to focus on making the application more streamlined, organized, and user-friendly, with an overall design overhaul. I went straight to work on improving the applications appearance, so I created a consistent color scheme of a dark navy complimented by orange accents. The home page was also becoming quite cluttered during development, so I created two separate pages for progress viewing and user settings. The user settings allowed users to manage their preferences and set weight goals. The progress page also made it easier for users to visualize their progress over time and having this on a separate page decluttered the application a ton. I also added proper logout functionality and improved upon the input validation to help stop invalid entries from being made that would normally cause the application to crash. Another improvement I made was adding password hashing instead of storing the user's passwords as strings. This helped address a major security weakness within my original application. 
+				</p>
+				<p>
+					The enhancements made in this milestone primarily follow those of outcomes four and five. Outcome four was met by implementing Java solutions in my Android application that followed proper software development practices with a focus on adding useful features for the users. I demonstrated competency in outcome 5 by identifying the security weaknesses of invalid inputs and weak password storage and handling. I then went on to implement proper password hashing and strong input validations in my input fields to prevent logical errors and crashes. All these improvements helped me to better understand software design and planning while also having a security mindset when developing these new features. 
                 </p>
             </article>
             <article class="enhancement">
                 <h3>2. Algorithms and Data Structures</h3>
-                <p>
-                    A custom progress graph that organizes and
-                    displays weight entries over time.
-                </p>
-            
                 <h4>Enhancement Narrative</h4>
                 <p>
                     The artifact that I selected for enhancement two, algorithms and data structures, is again, my weight tracker Android application, originally developed in CS-360 during the May-June 2026 term. It is a basic Android application that allows users to create accounts, log in, add, view, update, and delete their weight entries. It uses Java as the main programming language and SQLite as the lightweight database to manage user information and weight records. 
-
-I chose this artifact again for this second enhancement because I wanted to improve how the information was being processed and displayed to the users. The original code already had the SQLite database that stored the weight records from the users. I used a Cursor to retrieve the weight records from the database and an ArrayList to set that information up to then be displayed by an ArrayAdapter and GridView. The application also used some basic loops and conditional statements to process the records and determine if a weight entry could be added or updated. For the actual enhancement, I added a new page where users could view their weight progression through a custom line graph with different data points. The graph uses ArrayLists to organize the user's recorded weights and corresponding dates. Before displaying the information, the application uses collections.sort() and a comparator to arrange the weight entries from oldest to newest based on their dates. It then loops through the weight entries to find the lowest and highest recorded weights and calculates where each entry should appear on the graph. The application also compares the user's starting weight, current weight, and goal weight to determine their progress toward their selected goal of gaining, losing, or maintaining weight. The graph also has an interactive feature where the user can tap on the different points along the graph where they can see the date and weight of that point in time. These improvements gave me the opportunity to work more with data structures and algorithmic logic. 
-
-The enhancements that I made in this milestone follow along the lines of outcome three. I demonstrated proficiency in this outcome by adding a custom progress line graph that provides users with a visual way to understand their weight trends. I utilized ArrayLists, loops, and arithmetic operations to organize weight entries, and display them appropriately along the graph. I also implemented an algorithm that could detect user taps on the screen and choose the closest point on the graph in relation to the tap. With more time I would like to also implement a progress tracker that gives a percentage of how close the user is to reaching their weight goal with an accommodating visual as well. 
-
-One of the biggest things I took away from this milestone was how important an understanding of basic algorithms and data structures is when developing application logic. I already had an understanding of loops and lists, but working on this graph helped me to challenge myself in creating something more advanced. One of the biggest challenges was calculating the points on the graph and getting them to appear in the right places. I had to make sure the weight of entries and their dates were staying connected and that the data would show up correctly when a user selected a point. 
+				</p>
+				<p>
+					I chose this artifact again for this second enhancement because I wanted to improve how the information was being processed and displayed to the users. The original code already had the SQLite database that stored the weight records from the users. I used a Cursor to retrieve the weight records from the database and an ArrayList to set that information up to then be displayed by an ArrayAdapter and GridView. The application also used some basic loops and conditional statements to process the records and determine if a weight entry could be added or updated. For the actual enhancement, I added a new page where users could view their weight progression through a custom line graph with different data points. The graph uses ArrayLists to organize the user's recorded weights and corresponding dates. Before displaying the information, the application uses Collections.sort() and a comparator to arrange the weight entries from oldest to newest based on their dates. It then loops through the weight entries to find the lowest and highest recorded weights and calculates where each entry should appear on the graph. The application also compares the user's starting weight, current weight, and goal weight to determine their progress toward their selected goal of gaining, losing, or maintaining weight. The graph also has an interactive feature where the user can tap on the different points along the graph where they can see the date and weight of that point in time. These improvements gave me the opportunity to work more with data structures and algorithmic logic. 
+				</p>
+				<p>
+					The enhancements that I made in this milestone follow along the lines of outcome three. I demonstrated proficiency in this outcome by adding a custom progress line graph that provides users with a visual way to understand their weight trends. I utilized ArrayLists, loops, and arithmetic operations to organize weight entries, and display them appropriately along the graph. I also implemented an algorithm that could detect user taps on the screen and choose the closest point on the graph in relation to the tap. With more time I would like to also implement a progress tracker that gives a percentage of how close the user is to reaching their weight goal with an accommodating visual as well. 
+				</p>
+				<p>
+					One of the biggest things I took away from this milestone was how important an understanding of basic algorithms and data structures is when developing application logic. I already had an understanding of loops and lists, but working on this graph helped me to challenge myself in creating something more advanced. One of the biggest challenges was calculating the points on the graph and getting them to appear in the right places. I had to make sure the weight of entries and their dates were staying connected and that the data would show up correctly when a user selected a point. 
                 </p>
             </article>
             <article class="enhancement">
                 <h3>3. Databases</h3>
-                <p>
-                    Improvements to database organization and
-                    user-specific weight record management.
-                </p>
-            
                 <h4>Enhancement Narrative</h4>
                 <p>
                     Like my last two artifact enhancements, I used my Android weight tracker application as the artifact for enhancement three, databases. Again, this application was made in my CS-360 class during my final term where we had to produce a basic application that could perform CRUD operations with SMS functionality and a basic database. I used Java as the main programming language alongside SQLite as the local database. 
-
-I selected this artifact because it had a basic database structure that I wanted to improve upon. The original version could store user account information, and weight entries, but it came with limitations. One of the biggest improvements I made was adding a user ID to the weights table. This allowed each weight entry to have an associated account linked to it. I created this because in the original code users would share their weight entries between each other which is not the intended functionality at all. I also updated the database methods so that any of the CRUD operations would also require the user ID for the same reason mentioned. This prevented users from messing with other records that were not related to them, which helped improve overall security of the application as well. I also expanded the users table to store additional information from the user, such as the user's goal weight, goal type, reminder status, and reminder frequency. I also implemented a background reminder functionality in place of the SMS functionality as I found it to be more useful to the user. It is just a simple notification feature that can be set up and adjusted by the user and turned on or off depending on their preference. All of these improvements helped to store information accurately and secure the information of each user. 
-
-The enhancements made for this milestone demonstrate work towards outcomes four and five. I showed work in outcome four by using Java, SQLite, and Android libraries to expand the database functionality and create an overall better user experience. I also demonstrated work towards outcome five by associating weight records with individual user accounts. These changes addressed the security and privacy vulnerabilities that existed within the original application. 
-
-One of the biggest things I took away from this milestone was how important it is to have a solid database design before starting work on an application. While working through this application, there were many times when I had to rework functionality or change database tables to accommodate improvements I wanted to make. I gained a better understanding of how database tables and relationships work to organize data and why it is important that they exist in the first place. A challenge I often faced while developing this application was having to add new fields or tables to my database. Another challenge I faced was how information was being stored and how secure it was. Overall, this milestone helped me to understand the importance of building a solid database foundation for any application that I will make in the future as well as the security requirements that should be considered when making any piece of software. 
+				</p>
+				<p>
+					I selected this artifact because it had a basic database structure that I wanted to improve upon. The original version could store user account information, and weight entries, but it came with limitations. One of the biggest improvements I made was adding a user ID to the weights table. This allowed each weight entry to have an associated account linked to it. I created this because in the original code users would share their weight entries between each other which is not the intended functionality at all. I also updated the database methods so that any of the CRUD operations would also require the user ID for the same reason mentioned. This prevented users from messing with other records that were not related to them, which helped improve overall security of the application as well. I also expanded the users table to store additional information from the user, such as the user's goal weight, goal type, reminder status, and reminder frequency. I also implemented a background reminder functionality in place of the SMS functionality as I found it to be more useful to the user. It is just a simple notification feature that can be set up and adjusted by the user and turned on or off depending on their preference. All of these improvements helped to store information accurately and secure the information of each user. 
+				</p>
+				<p>
+					The enhancements made for this milestone demonstrate work towards outcomes four and five. I showed work in outcome four by using Java, SQLite, and Android libraries to expand the database functionality and create an overall better user experience. I also demonstrated work towards outcome five by associating weight records with individual user accounts. These changes addressed the security and privacy vulnerabilities that existed within the original application. 
+				</p>
+				<p>
+					One of the biggest things I took away from this milestone was how important it is to have a solid database design before starting work on an application. While working through this application, there were many times when I had to rework functionality or change database tables to accommodate improvements I wanted to make. I gained a better understanding of how database tables and relationships work to organize data and why it is important that they exist in the first place. A challenge I often faced while developing this application was having to add new fields or tables to my database. Another challenge I faced was how information was being stored and how secure it was. Overall, this milestone helped me to understand the importance of building a solid database foundation for any application that I will make in the future as well as the security requirements that should be considered when making any piece of software. 
                 </p>
             </article>
         </section>
@@ -158,7 +146,16 @@ One of the biggest things I took away from this milestone was how important it i
                         Download Enhanced Project
                     </a>
                 </article>
-        
+		        <article class="project-card">
+				    <h3>Professional Self-Assessment</h3>
+				    <p>
+				        A reflection on my growth, skills, professional goals,
+				        and experience throughout the Computer Science program.
+				    </p>
+				    <a href="documents/CS-499 Self-Assessment.docx" download>
+				        Download Self-Assessment
+				    </a>
+				</article>
             </div>
         </section>
     </main>
