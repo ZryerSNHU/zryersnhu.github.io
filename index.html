@@ -133,7 +133,7 @@
             </article>
             <article class="enhancement">
                 <h3>3. Databases</h3>
-				<div class="screenshot-grid">
+				<div class="screenshot-grid database-grid">
 			        <div class="screenshot-card database-screenshot">
 			            <img src="Images/DB 1.png" alt="SQLite users table">
 			            <p>Users Table</p>
@@ -212,5 +212,16 @@
         <p>Zachary Fisher | SNHU CS-499 | Computer Science ePortfolio</p>
         <p><a href="#top" class="back-to-top">Back to Top</a></p>
     </footer>
+	<script>
+    const backToTop = document.querySelector(".back-to-top");
+
+    window.addEventListener("scroll", function() {
+        if (window.scrollY > 300) {
+            backToTop.classList.add("show");
+        } else {
+            backToTop.classList.remove("show");
+        }
+    });
+</script>
 </body>
 </html>
